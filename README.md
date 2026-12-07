@@ -142,7 +142,6 @@ MIT License
 ## 👥 기여자
 
 - 전체 팀 기여: [GitHub 기여자 목록](https://github.com/Joonsung-Byun/blooming-v1/graphs/contributors)
-- 이가은: [추천 기능 및 통합 기여 기록](docs/gaeun-contributions.md)
 
 
 ## 실행 환경 및 검증 범위
